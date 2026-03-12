@@ -1,0 +1,9 @@
+---
+import Home from "@modules/home/HomeWrapper"
+import Layout from "Layout.astro"
+import defaultTemplateConfig from "utils/config"
+---
+
+<Layout {...defaultTemplateConfig}>
+  <Home client:load config={defaultTemplateConfig} />
+</Layout>
